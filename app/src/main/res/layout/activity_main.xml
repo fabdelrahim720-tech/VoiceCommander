@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="rtl"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView style="@style/Header" android:text="الصلاحيات" />
+        <Button android:id="@+id/btnMic" style="@style/Wide" />
+        <Button android:id="@+id/btnNotif" style="@style/Wide" />
+        <Button android:id="@+id/btnAccessibility" style="@style/Wide" />
+        <Button android:id="@+id/btnOverlay" style="@style/Wide" />
+        <Button android:id="@+id/btnBattery" style="@style/Wide" />
+        <Button android:id="@+id/btnAppInfo" style="@style/Wide"
+            android:text="معلومات التطبيق (للسماح بالإعدادات المقيّدة)" />
+
+        <TextView style="@style/Header" android:text="الاستماع" />
+        <Button android:id="@+id/btnService" style="@style/Wide" />
+        <Switch android:id="@+id/swWake" style="@style/Wide" android:text="طلب كلمة تنبيه قبل الأمر" />
+        <EditText android:id="@+id/etWake" style="@style/Wide" android:hint="كلمة التنبيه" android:inputType="text" />
+        <Switch android:id="@+id/swOffline" style="@style/Wide" android:text="تفضيل التعرف دون إنترنت" />
+        <EditText android:id="@+id/etLang" style="@style/Wide" android:hint="رمز اللغة مثل ar-SA" android:inputType="text" />
+        <Button android:id="@+id/btnSaveSettings" style="@style/Wide" android:text="حفظ الإعدادات" />
+
+        <TextView style="@style/Header" android:text="أمر جديد" />
+        <EditText android:id="@+id/etPhrase" style="@style/Wide" android:hint="العبارة المنطوقة، مثل: افتح الرسائل" android:inputType="text" />
+        <Spinner android:id="@+id/spType" style="@style/Wide" android:minHeight="48dp" />
+        <EditText android:id="@+id/etValue" style="@style/Wide" android:hint="القيمة (اسم التطبيق أو الحزمة، النص، مدة بالملّي ثانية)" android:inputType="text" />
+        <Button android:id="@+id/btnAddStep" style="@style/Wide" android:text="إضافة خطوة إلى التسلسل" />
+        <TextView android:id="@+id/tvSteps" style="@style/Wide" android:padding="8dp" />
+        <Button android:id="@+id/btnClearSteps" style="@style/Wide" android:text="مسح الخطوات" />
+        <Button android:id="@+id/btnSave" style="@style/Wide" android:text="حفظ الأمر" />
+
+        <TextView style="@style/Header" android:text="أوامري (اضغط للحذف)" />
+        <LinearLayout android:id="@+id/listCommands" style="@style/Wide" android:orientation="vertical" />
+
+        <TextView style="@style/Header" android:text="السجل" />
+        <Button android:id="@+id/btnClearLog" style="@style/Wide" android:text="مسح السجل" />
+        <TextView android:id="@+id/tvLog" style="@style/Wide" android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>
